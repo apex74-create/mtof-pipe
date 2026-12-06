@@ -16340,6 +16340,30 @@
       },
       "grade": "PASS",
       "detail": "envelope byte-identical in transit; payload reassembled hash-identical at the far end over plain http"
+    },
+    {
+      "cycle": 681,
+      "runner": "github-actions",
+      "startedUtc": "2026-12-06T09:10:23.550349+00:00",
+      "publishedUtc": "2026-12-06T09:10:25.546117+00:00",
+      "fetchedUtc": "2026-12-06T09:11:05.801110+00:00",
+      "payloadName": "heartbeat-cycle-0681.txt",
+      "payloadBytes": 790,
+      "payloadSha256": "afba4c9b1f51e80a0c13dda6e8093b41852e49c4e788e09c3057838f2edfbbdd",
+      "envelopeBytes": 7195,
+      "envelopeSha256AsPublished": "3f6e5e7c7c4ddcc2fdf9ed774026d581f44f34b1405fe40911a7a6216241e6e0",
+      "envelopeSha256AsFetched": "3f6e5e7c7c4ddcc2fdf9ed774026d581f44f34b1405fe40911a7a6216241e6e0",
+      "farEndSha256": "afba4c9b1f51e80a0c13dda6e8093b41852e49c4e788e09c3057838f2edfbbdd",
+      "httpStatus": 200,
+      "restingEnvelopeCheck": {
+        "result": "match",
+        "priorCycle": 680,
+        "expectedSha256": "b021d2380d2bedec5fe927b24f3b4a0dd6600251ce9116742363085553feedd1",
+        "httpStatus": 200,
+        "fetchedSha256": "b021d2380d2bedec5fe927b24f3b4a0dd6600251ce9116742363085553feedd1"
+      },
+      "grade": "PASS",
+      "detail": "envelope byte-identical in transit; payload reassembled hash-identical at the far end over plain http"
     }
   ],
   "format": "MTOF",
