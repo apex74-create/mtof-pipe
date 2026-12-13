@@ -24908,6 +24908,30 @@
       },
       "grade": "INTERRUPTED",
       "detail": "publish-converge leg failed: pipe answered but never served cycle 1037's envelope within 600s"
+    },
+    {
+      "cycle": 1038,
+      "runner": "github-actions",
+      "startedUtc": "2026-12-13T21:10:25.369847+00:00",
+      "publishedUtc": "2026-12-13T21:10:27.381430+00:00",
+      "fetchedUtc": null,
+      "payloadName": "heartbeat-cycle-1038.txt",
+      "payloadBytes": 790,
+      "payloadSha256": "8e814f8023c40ac903720efc2906eb4376f963709361e1f5b0ee76a901455129",
+      "envelopeBytes": 7195,
+      "envelopeSha256AsPublished": "c785652567dc9b50716db54c8e071cf8fa0c5f47f5fd7dad32969c8b4db15f74",
+      "envelopeSha256AsFetched": null,
+      "farEndSha256": null,
+      "httpStatus": null,
+      "restingEnvelopeCheck": {
+        "result": "match",
+        "priorCycle": 1037,
+        "expectedSha256": "cd944ed340c499429930ea0b6b8eee22b70c5f7039cc105e3f43c0c0906f14da",
+        "httpStatus": 200,
+        "fetchedSha256": "cd944ed340c499429930ea0b6b8eee22b70c5f7039cc105e3f43c0c0906f14da"
+      },
+      "grade": "INTERRUPTED",
+      "detail": "receive leg failed: receiver produced no log (REFUSED: fetch was redirected off http to https://pipe.apex-airsolutions.com/envelope.mtof.json)"
     }
   ],
   "format": "MTOF",
