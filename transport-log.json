@@ -29684,6 +29684,30 @@
       },
       "grade": "INTERRUPTED",
       "detail": "receive leg failed: receiver produced no log (REFUSED: fetch was redirected off http to https://pipe.apex-airsolutions.com/envelope.mtof.json)"
+    },
+    {
+      "cycle": 1237,
+      "runner": "github-actions",
+      "startedUtc": "2026-12-18T02:12:44.632479+00:00",
+      "publishedUtc": "2026-12-18T02:12:46.466630+00:00",
+      "fetchedUtc": null,
+      "payloadName": "heartbeat-cycle-1237.txt",
+      "payloadBytes": 789,
+      "payloadSha256": "4261b571e2e15dc19539423fe460360926a05e9ca15690751fc68062e04b8211",
+      "envelopeBytes": 7187,
+      "envelopeSha256AsPublished": "d1aa5f33067029e29aacbefbdc81c0768ed51bcaf932d5ab35a4e6a89cd61396",
+      "envelopeSha256AsFetched": null,
+      "farEndSha256": null,
+      "httpStatus": null,
+      "restingEnvelopeCheck": {
+        "result": "match",
+        "priorCycle": 1236,
+        "expectedSha256": "1933b344fd19a57152a91332452f16a5af349c7d0c5b17007b079878f798bb26",
+        "httpStatus": 200,
+        "fetchedSha256": "1933b344fd19a57152a91332452f16a5af349c7d0c5b17007b079878f798bb26"
+      },
+      "grade": "INTERRUPTED",
+      "detail": "receive leg failed: receiver produced no log (REFUSED: fetch was redirected off http to https://pipe.apex-airsolutions.com/envelope.mtof.json)"
     }
   ],
   "format": "MTOF",
